@@ -1,0 +1,31 @@
+# Profile map consumed by lib/bindings.sh.
+version: 1
+default_profile: history-search
+profiles:
+  history-search:
+    description: Prefix-aware history search on arrows and C-p/C-n.
+    editing_mode: emacs
+    bindings:
+      - key: '\C-p'
+        action: history-search-backward
+      - key: '\C-n'
+        action: history-search-forward
+      - key: '\e[A'
+        action: history-search-backward
+      - key: '\e[B'
+        action: history-search-forward
+    settings:
+      completion-ignore-case: on
+      bell-style: none
+      enable-bracketed-paste: on
+  vi-lite:
+    description: Same history search, vi command keymap.
+    editing_mode: vi
+    bindings:
+      - key: '\C-p'
+        action: history-search-backward
+      - key: '\C-n'
+        action: history-search-forward
+    settings:
+      bell-style: none
+      history-preserve-point: on
