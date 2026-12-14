@@ -22,6 +22,9 @@ target: /tmp/inputrc.test
 would write /tmp/inputrc.test
 ```
 
+Without `--force` an existing target is left alone, so the dry run is the
+safe way to see what would change on a fresh machine.
+
 ## Keys
 
 | Key | Action |
